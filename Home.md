@@ -14,8 +14,8 @@ Welcome to the DevOps-Examples-Doc wiki!
 * Clone this repo 'git clone https://github.com/cpwr-devops/DevOps-Examples-Doc.git'
 * Open the Folder you cloned this repo to in Visual Studio Code (File/Open Folder)
 * In Visual Studio Code, Open a Bash Terminal Window (Terminal/New Terminal)
-* In terminal execute 'npm install'
-* In terminal execute 'npm run docs:dev'
+* In terminal execute 'npm install'.  You can ignore the warnings
+* In terminal execute 'npm run docs:dev' 
 * Once the build completes successfully, you should see: 
      DONE  [16:53:13] Build 1dc630 finished in 238 ms! (http://localhost:8080/)
 * Click the link to see a local instance of the doc site
