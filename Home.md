@@ -9,8 +9,6 @@ Welcome to the DevOps-Examples-Doc wiki!
 * Install Visual Studio Code (https://code.visualstudio.com/)
 * In Visual Studio Code Install the 'Docs Authoring Pack' Extension
 
-***
-
 ## Setup your local environment
 
 * Clone this repo 'git clone https://github.com/cpwr-devops/DevOps-Examples-Doc.git'
@@ -21,7 +19,6 @@ Welcome to the DevOps-Examples-Doc wiki!
 * Once the build completes successfully, you should see: 
      DONE  [16:53:13] Build 1dc630 finished in 238 ms! (http://localhost:8080/)
 * Click the link to see a local instance of the doc site
-***
 
 ## Publishing a change
 
@@ -30,8 +27,6 @@ Welcome to the DevOps-Examples-Doc wiki!
 * Clone the new branch locally
 * When you are complete with your changes, create a Pull Request from your branch to the master branch
 * Once the change is merged, the Production site will automatically be rebuilt with the new changes
-
-***
 
 https://devops.api.compuware.com/
 
