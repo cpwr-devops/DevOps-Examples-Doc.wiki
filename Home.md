@@ -16,9 +16,9 @@ Welcome to the DevOps-Examples-Doc wiki!
 * In Visual Studio Code, Open a Bash Terminal Window (Terminal/New Terminal)
 * In terminal execute 'npm install'.  You can ignore the warnings
 * In terminal execute 'npm run docs:dev' 
-* Once the build completes successfully, you should see: 
+* Once the build completes successfully, you should see something similar to this: 
      DONE  [16:53:13] Build 1dc630 finished in 238 ms! (http://localhost:8080/)
-* Click the link to see a local instance of the doc site
+* Click the link to see a local instance of the doc site.  If you have trouble loading it, make sure the URL is just http://localhost:8080 and doesn't have any extra chars like )
 
 ## Publishing a change
 
@@ -28,6 +28,8 @@ Welcome to the DevOps-Examples-Doc wiki!
 * When you are complete with your changes, create a Pull Request from your branch to the master branch
 * Once the change is merged, the Production site will automatically be rebuilt with the new changes
 
-https://devops.api.compuware.com/
+This is the production URL for the site:
+https://devops.compuware.com/
 
+This is a netlify URL to the site.  This should not be used normally:
 https://stupefied-morse-75ab2e.netlify.com/
