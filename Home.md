@@ -29,7 +29,7 @@ Welcome to the DevOps-Examples-Doc wiki!
 * Once the change is merged, the Production site will automatically be rebuilt with the new changes
 
 This is the production URL for the site:
-https://devops.compuware.com/
+https://devops.api.compuware.com
 
 This is a netlify URL to the site.  This should not be used normally:
 https://stupefied-morse-75ab2e.netlify.com/
